@@ -1,0 +1,12 @@
+Request 'P001' -> doctor 0, slot 0
+Request 'P002' -> doctor 0, slot 1
+Request 'P003' -> NOT ALLOCATED
+Request 'P001' -> NOT ALLOCATED
+Request '' -> NOT ALLOCATED
+Invalid doctor 5 -> NOT ALLOCATED
+Call token 4 (EMERGENCY)
+Call token 3 (SENIOR)
+Call token 5 (SENIOR)
+Call token 2 (APPOINTMENT)
+Call token 1 (NORMAL)
+Queue empty

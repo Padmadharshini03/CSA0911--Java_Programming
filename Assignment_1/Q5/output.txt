@@ -1,0 +1,8 @@
+static token 1 | branch token CHN-001 Ravi Kumar
+static token 2 | branch token CHN-002 Lakshmi Devi
+static token 3 | branch token TBM-001 Arun Prakash
+static token 4 | branch token CHN-003 Sneha R
+static token 5 | branch token TBM-002 Mohan Das
+Registered patients (all branches): 5
+alias still set, object alive: true
+all references removed, collected: true
