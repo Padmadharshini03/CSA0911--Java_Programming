@@ -1,0 +1,12 @@
+T01|Normal|Book first slot|0|0|PASS
+T02|Normal|Bill for consultation|500.00|500.00|PASS
+T03|Normal|Emergency after walk-in|P3|P3|PASS
+T04|Boundary|Age 60 before appointment|P2|P2|PASS
+T05|Boundary|Age 120|120|120|PASS
+T06|Boundary|Third booking, 2 slots|No slot available|No slot available|PASS
+T07|Boundary|Empty queue|null|null|PASS
+T08|Invalid|Age 121|Invalid age|Invalid age|PASS
+T09|Invalid|Blank ID|Blank patient ID|Blank patient ID|PASS
+T10|Invalid|Negative fee|Negative fee|Negative fee|PASS
+T11|Invalid|Duplicate ID|Duplicate patient ID|Duplicate patient ID|PASS
+T12|Invalid|Pay bill twice|Already paid|Already paid|PASS

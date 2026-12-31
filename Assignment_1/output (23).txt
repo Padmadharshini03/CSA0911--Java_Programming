@@ -1,0 +1,6 @@
+Token 3 Arun Prakash priority 1 paid Rs.500.00
+Token 2 Lakshmi Devi priority 2 paid Rs.500.00
+Token 4 Sneha R priority 3 paid Rs.500.00
+Token 1 Ravi Kumar priority 4 paid Rs.500.00
+Tele-consultation Mohan Das paid Rs.250.00
+Patients=5 Appointments=3 Bills=5 Collected=Rs.2250.00
