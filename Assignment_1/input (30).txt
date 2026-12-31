@@ -1,3 +1,0 @@
-WALKIN,P001,Ravi Kumar,45,1
-APPOINTMENT,P002,Lakshmi Devi,67,09:00
-EMERGENCY,P003,Arun Prakash,30,chest pain

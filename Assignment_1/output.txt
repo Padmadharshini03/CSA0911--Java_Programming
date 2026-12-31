@@ -1,7 +1,0 @@
-Ravi Kumar | Patient | priority 4 | fee 500.0 | with lab 650.0
-Sneha R | AppointmentPatient | priority 3 | fee 500.0 | with lab 650.0
-Arun Prakash | EmergencyPatient | priority 1 | fee 700.0 | with lab 850.0
-Lakshmi Devi | Patient | priority 2 | fee 500.0 | with lab 650.0
-equals: true
-same hashCode: true
-duplicate added: false

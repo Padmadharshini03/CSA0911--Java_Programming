@@ -1,5 +1,0 @@
-Token 3 Arun Prakash priority 1 paid Rs.500.00
-Token 2 Lakshmi Devi priority 2 paid Rs.500.00
-Token 4 Sneha R priority 3 paid Rs.500.00
-Token 1 Ravi Kumar priority 4 paid Rs.500.00
-Patients=4 Appointments=2 Bills=4 Collected=Rs.2000.00

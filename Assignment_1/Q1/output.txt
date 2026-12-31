@@ -1,3 +1,0 @@
-Token 1 | P001 | Ravi Kumar | WALK_IN | priority NORMAL
-Token 2 | P002 | Lakshmi Devi | APPOINTMENT | priority SENIOR
-Token 3 | P003 | Arun Prakash | EMERGENCY | priority EMERGENCY

@@ -1,4 +1,0 @@
-Emergency | Arun Prakash | priority 1 | Rs.700.00
-  SMS to 9000000002: Please proceed to the doctor
-Walk-in | Ravi Kumar | priority 4 | Rs.500.00
-  SMS to 9000000001: Please proceed to the doctor
