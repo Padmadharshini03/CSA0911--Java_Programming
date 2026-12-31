@@ -1,0 +1,6 @@
+1,NORMAL,false
+2,APPOINTMENT,false
+3,SENIOR,false
+4,EMERGENCY,false
+5,SENIOR,false
+6,EMERGENCY,true

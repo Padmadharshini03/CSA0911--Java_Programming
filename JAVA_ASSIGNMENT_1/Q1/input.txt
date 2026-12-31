@@ -1,0 +1,3 @@
+P001,Ravi Kumar,45,WALK_IN
+P002,Lakshmi Devi,67,APPOINTMENT
+P003,Arun Prakash,30,EMERGENCY
